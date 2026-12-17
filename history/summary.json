@@ -9,7 +9,7 @@
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "14.39%",
+    "uptimeYear": "14.36%",
     "time": 1418,
     "timeDay": 0,
     "timeWeek": 0,
@@ -24,7 +24,7 @@
       "2026-01-18": 52,
       "2026-01-19": 44,
       "2026-01-27": 25,
-      "2026-12-17": 229,
+      "2026-12-17": 353,
       "2026-12-16": 1440,
       "2026-12-15": 1440,
       "2026-12-14": 1440,
@@ -357,7 +357,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-17": 229,
+      "2026-12-17": 353,
       "2026-12-16": 1440,
       "2026-12-15": 1440,
       "2026-12-14": 1440,
@@ -738,7 +738,7 @@
     "time": 280,
     "timeDay": 352,
     "timeWeek": 283,
-    "timeMonth": 267,
+    "timeMonth": 265,
     "timeYear": 274,
     "dailyMinutesDown": {}
   },
@@ -752,7 +752,7 @@
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "38.53%",
+    "uptimeYear": "38.50%",
     "time": 736,
     "timeDay": 0,
     "timeWeek": 0,
@@ -761,7 +761,7 @@
     "dailyMinutesDown": {
       "2026-04-08": 153,
       "2026-04-07": 440,
-      "2026-12-17": 229,
+      "2026-12-17": 353,
       "2026-12-16": 1440,
       "2026-12-15": 1440,
       "2026-12-14": 1440,
@@ -1005,7 +1005,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-17": 229,
+      "2026-12-17": 353,
       "2026-12-16": 1440,
       "2026-12-15": 1440,
       "2026-12-14": 1440,
@@ -1377,16 +1377,16 @@
     "url": "https://sonarqube.dev.securitize.io",
     "icon": "https://icons.duckduckgo.com/ip3/sonarqube.dev.securitize.io.ico",
     "slug": "sonar-q",
-    "status": "down",
+    "status": "up",
     "uptime": "99.42%",
-    "uptimeDay": "97.08%",
-    "uptimeWeek": "99.58%",
-    "uptimeMonth": "99.90%",
-    "uptimeYear": "99.36%",
-    "time": 329,
-    "timeDay": 250,
+    "uptimeDay": "88.48%",
+    "uptimeWeek": "98.35%",
+    "uptimeMonth": "99.62%",
+    "uptimeYear": "99.33%",
+    "time": 328,
+    "timeDay": 256,
     "timeWeek": 266,
-    "timeMonth": 255,
+    "timeMonth": 258,
     "timeYear": 322,
     "dailyMinutesDown": {
       "2025-12-29": 214,
@@ -1413,7 +1413,7 @@
       "2026-04-12": 46,
       "2026-05-13": 195,
       "2026-08-18": 22,
-      "2026-12-17": 42
+      "2026-12-17": 166
     }
   }
 ]
