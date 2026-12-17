@@ -5,16 +5,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.intranet-casaho.com.ar.ico",
     "slug": "casa-ho",
     "status": "down",
-    "uptime": "82.26%",
+    "uptime": "82.23%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "14.59%",
-    "time": 1411,
+    "uptimeYear": "14.40%",
+    "time": 1418,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
-    "timeYear": 1497,
+    "timeYear": 1501,
     "dailyMinutesDown": {
       "2025-12-27": 29,
       "2026-01-01": 18,
@@ -24,7 +24,8 @@
       "2026-01-18": 52,
       "2026-01-19": 44,
       "2026-01-27": 25,
-      "2026-12-16": 630,
+      "2026-12-17": 187,
+      "2026-12-16": 1440,
       "2026-12-15": 1440,
       "2026-12-14": 1440,
       "2026-12-13": 1440,
@@ -345,7 +346,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.intranet-moho.com.ar.ico",
     "slug": "moho",
     "status": "down",
-    "uptime": "55.18%",
+    "uptime": "55.16%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -356,7 +357,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-16": 630,
+      "2026-12-17": 187,
+      "2026-12-16": 1440,
       "2026-12-15": 1440,
       "2026-12-14": 1440,
       "2026-12-13": 1440,
@@ -719,8 +721,7 @@
       "2025-12-21": 1440,
       "2025-12-20": 1440,
       "2025-12-19": 1440,
-      "2025-12-18": 1440,
-      "2025-12-17": 1440
+      "2025-12-18": 1440
     }
   },
   {
@@ -735,10 +736,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 280,
-    "timeDay": 361,
-    "timeWeek": 287,
+    "timeDay": 352,
+    "timeWeek": 283,
     "timeMonth": 267,
-    "timeYear": 273,
+    "timeYear": 274,
     "dailyMinutesDown": {}
   },
   {
@@ -747,20 +748,21 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.doctor-arganaraz.com.ar.ico",
     "slug": "doctor-arganaraz",
     "status": "down",
-    "uptime": "86.36%",
+    "uptime": "86.33%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "38.73%",
-    "time": 734,
+    "uptimeYear": "38.54%",
+    "time": 736,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
-    "timeYear": 782,
+    "timeYear": 784,
     "dailyMinutesDown": {
       "2026-04-08": 153,
       "2026-04-07": 440,
-      "2026-12-16": 630,
+      "2026-12-17": 187,
+      "2026-12-16": 1440,
       "2026-12-15": 1440,
       "2026-12-14": 1440,
       "2026-12-13": 1440,
@@ -1003,7 +1005,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-16": 630,
+      "2026-12-17": 187,
+      "2026-12-16": 1440,
       "2026-12-15": 1440,
       "2026-12-14": 1440,
       "2026-12-13": 1440,
@@ -1366,8 +1369,7 @@
       "2025-12-21": 1440,
       "2025-12-20": 1440,
       "2025-12-19": 1440,
-      "2025-12-18": 1440,
-      "2025-12-17": 1440
+      "2025-12-18": 1440
     }
   },
   {
@@ -1375,19 +1377,18 @@
     "url": "https://sonarqube.dev.securitize.io",
     "icon": "https://icons.duckduckgo.com/ip3/sonarqube.dev.securitize.io.ico",
     "slug": "sonar-q",
-    "status": "up",
-    "uptime": "99.42%",
-    "uptimeDay": "100.00%",
+    "status": "down",
+    "uptime": "99.43%",
+    "uptimeDay": "99.97%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.36%",
     "time": 329,
-    "timeDay": 393,
-    "timeWeek": 281,
-    "timeMonth": 258,
-    "timeYear": 323,
+    "timeDay": 250,
+    "timeWeek": 266,
+    "timeMonth": 255,
+    "timeYear": 322,
     "dailyMinutesDown": {
-      "2025-12-17": 166,
       "2025-12-29": 214,
       "2025-12-31": 20,
       "2026-01-09": 28,
@@ -1411,7 +1412,8 @@
       "2026-04-09": 75,
       "2026-04-12": 46,
       "2026-05-13": 195,
-      "2026-08-18": 22
+      "2026-08-18": 22,
+      "2026-12-17": 0
     }
   }
 ]
