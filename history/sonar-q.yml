@@ -1,7 +1,7 @@
 url: https://sonarqube.dev.securitize.io
-status: down
-code: 502
-responseTime: 157
-lastUpdated: 2026-12-17T03:06:51.605Z
+status: up
+code: 200
+responseTime: 270
+lastUpdated: 2026-12-17T05:52:46.651Z
 startTime: 2022-02-03T21:21:26.000Z
 generator: Upptime <https://github.com/upptime/upptime>
